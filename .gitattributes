@@ -35,3 +35,4 @@ saved_model/**/* filter=lfs diff=lfs merge=lfs -text
 *tfevents* filter=lfs diff=lfs merge=lfs -text
 SexyGPT-v2-Thinking-Female-q4_k_m.gguf filter=lfs diff=lfs merge=lfs -text
 SexyGPT-v2-Thinking-Female-q8_0.gguf filter=lfs diff=lfs merge=lfs -text
+SexyGPT-v2-Thinking-Female-q4_k_m-lora.gguf filter=lfs diff=lfs merge=lfs -text
