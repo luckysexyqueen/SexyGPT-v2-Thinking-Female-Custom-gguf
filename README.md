@@ -11,7 +11,6 @@ tags:
 - Taboo
 - Teacher-student sex
 - Uncensored
-- Qwen
 base_model:
 - Qwen/Qwen3-0.6B
 - Guilherme34/GPT-OSS-UNCENSORED_MAKING-20B-lora-gguf
