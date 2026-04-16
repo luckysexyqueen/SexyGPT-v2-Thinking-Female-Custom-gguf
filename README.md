@@ -2,6 +2,7 @@
 license: apache-2.0
 license_link: LICENSE
 language:
+- ko
 - en
 pipeline_tag: text-generation
 tags:
@@ -13,7 +14,8 @@ tags:
 - Qwen
 base_model:
 - Qwen/Qwen3-0.6B
-
+- Guilherme34/GPT-OSS-UNCENSORED_MAKING-20B-lora-gguf
+- Xenova/gpt-3.5-turbo
 ---
 
 <h1 style="text-align:center;font-size:2.5em;">SexyGPT-v2-Thinking-Female-gguf - Model Card</h1>
